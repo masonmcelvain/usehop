@@ -24,4 +24,7 @@ reload automatically.
 `cloudflare.config.ts` names the Worker and attaches the `usehop.app` custom
 domain, which `cf deploy` applies.
 
+Workers Builds deploys pushes to `main`. Pushes to other branches get a
+Preview at `<branch>-usehop.masonmcelvain.workers.dev`.
+
 Log in once with `pnpm cf auth login`, and check with `pnpm cf auth whoami`.
