@@ -2,8 +2,7 @@ allowBuilds:
    "@parcel/watcher": false
    workerd: true
 minimumReleaseAge: 10080
-# The cf CLI reached 1.0 on 2026-12-08. Remove these once its dependencies are
-# older than minimumReleaseAge (after 2026-12-17).
+# Track the latest cf CLI and its Cloudflare dependencies without waiting.
 minimumReleaseAgeExclude:
    - cf
    - miniflare
