@@ -3,7 +3,7 @@
 
 The landing page for [Hop](https://github.com/masonmcelvain/hop), served at
 [usehop.app](https://usehop.app). It is a single static page: `index.html`
-styled with Tailwind (`src/styles.css`), with static files in `public/`. It is
+styled with Tailwind (`styles.css`), with static files in `public/`. It is
 hosted on Cloudflare Workers as an assets-only Worker, managed with the
 [`cf` CLI](https://www.npmjs.com/package/cf).
 
@@ -14,7 +14,7 @@ pnpm install
 pnpm dev
 ```
 
-Then open the URL it prints. Changes to `index.html` and `src/styles.css`
+Then open the URL it prints. Changes to `index.html` and `styles.css`
 reload automatically.
 
 ## Building and deploying
