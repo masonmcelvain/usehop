@@ -1,3 +1,10 @@
 allowBuilds:
-   sharp: true
+   "@parcel/watcher": false
+   workerd: true
 minimumReleaseAge: 10080
+# Track the latest cf CLI and its Cloudflare dependencies without waiting.
+minimumReleaseAgeExclude:
+   - cf
+   - miniflare
+   - workerd
+   - "@cloudflare/*"

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <title>Hop</title>
+      <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+      <link rel="stylesheet" href="/src/styles.css" />
+   </head>
+   <body>
+      <div
+         class="mx-auto flex min-h-screen w-full max-w-[70rem] flex-col justify-start px-4 md:px-6 lg:px-8"
+      >
+         <header class="my-8 flex w-full items-center justify-start">
+            <svg
+               class="size-14"
+               aria-hidden="true"
+               viewBox="0 0 500 500"
+               xmlns="http://www.w3.org/2000/svg"
+            >
+               <circle fill="rgb(255, 254, 254)" cx="250" cy="250" r="245" />
+               <path
+                  d="M 188.016 63.608 C 176.94 64.713 159.511 66.102 159.338 81.517 C 159.246 89.658 166.005 97.683 180.408 105.358 C 185.043 107.827 188.759 109.572 188.446 109.611 C 188.172 109.611 185.113 108.967 181.617 108.597 C 127.461 102.865 144.192 138.64 156.216 150.424 C 168.374 162.34 188.563 173.68 213.965 182.147 C 224.07 185.504 229.728 187.063 237.961 188.624 C 248.731 190.693 250.993 191.512 255.987 195.258 C 263.01 200.563 266.835 207.9 265.704 214.026 C 264.104 222.571 255.247 229.516 238.39 235.486 C 212.053 244.772 200.736 249.377 186.846 256.283 C 176.505 261.473 165.307 268.106 158.635 273.023 C 157.308 273.959 156.607 274.271 156.489 273.959 C 156.41 273.686 155.592 272.516 154.734 271.344 C 148.139 262.722 135.925 261.668 127.927 269.081 C 121.763 274.779 120.279 283.323 124.183 290.972 C 125.195 293.001 128.004 296.161 129.838 297.409 L 130.774 298.034 L 123.596 305.564 C 107.559 322.304 100.029 331.785 95.776 340.681 C 90.625 351.45 87.933 367.917 89.883 377.008 C 92.731 390.469 106.35 396.049 121.841 390.08 C 129.37 387.192 137.644 381.027 149.504 369.594 C 162.264 357.264 166.243 354.143 174.632 349.851 C 188.719 342.672 210.101 337.208 246.077 331.628 C 273.898 327.298 285.876 325.112 308.39 320.119 C 327.47 315.905 328.992 315.631 334.181 315.358 C 339.761 315.045 344.054 315.788 354.589 318.752 C 365.982 321.953 372.693 324.02 386.038 328.508 C 392.476 330.654 400.553 333.267 403.986 334.283 C 409.605 335.921 410.619 336.116 414.131 336.116 C 421.389 336.077 427.475 332.878 431.339 327.064 C 436.958 318.558 435.865 307.671 428.685 300.492 C 426.501 298.345 423.653 296.59 419.711 294.99 C 418.306 294.444 418.306 293.469 419.673 292.962 C 420.257 292.726 423.301 292.376 426.423 292.181 C 433.055 291.751 436.177 290.932 439.494 288.787 C 443.903 285.938 446.713 282.231 448.507 277.002 C 449.56 273.881 449.483 267.91 448.312 264.517 C 446.556 259.366 442.304 254.489 437.621 252.303 C 436.528 251.757 430.403 249.806 424.082 247.933 C 401.841 241.456 400.514 240.949 396.963 237.555 C 393.335 234.12 391.345 228.462 392.086 223.703 C 392.319 222.376 393.491 219.606 395.519 215.704 C 400.904 205.403 401.996 199.394 400.319 189.718 C 397.08 171.106 384.477 153.859 368.596 146.289 C 356.618 140.591 343.819 139.186 327.509 141.802 C 322.71 142.582 320.447 142.543 318.574 141.606 C 314.789 139.773 311.98 136.456 305.892 126.429 C 292.275 104.15 274.482 87.486 252.398 76.406 C 240.107 70.24 206.714 61.743 188.016 63.608 Z M 347.605 169.505 C 351.35 170.792 354.705 174.148 356.344 178.205 C 357.398 180.861 357.359 185.581 356.228 188.507 C 354.355 193.385 349.126 197.286 343.897 197.715 C 332.816 198.575 324.895 187.337 329.46 177.192 C 330.592 174.695 333.518 171.535 335.821 170.324 C 339.332 168.53 343.859 168.178 347.605 169.505 Z"
+                  fill="rgb(37, 41, 47)"
+               />
+            </svg>
+            <h1 class="ml-4 font-semibold">Hop</h1>
+            <a
+               class="ml-auto text-lg"
+               href="https://github.com/masonmcelvain/hop"
+               target="_blank"
+               >GitHub</a
+            >
+         </header>
+         <main class="flex flex-col space-y-8 md:space-y-16">
+            <section
+               class="flex flex-col items-center justify-between md:flex-row md:px-24 lg:px-48"
+            >
+               <div class="flex flex-col items-center justify-center">
+                  <img
+                     src="/screenshot.png"
+                     alt="Screenshot of hop in action"
+                     width="318"
+                     height="436"
+                     fetchpriority="high"
+                     class="rounded-md shadow-lg shadow-zinc-500"
+                  />
+               </div>
+               <div
+                  class="mt-12 flex flex-col items-center justify-center space-y-4 text-center md:mt-0"
+               >
+                  <h2 class="mb-8 font-semibold">
+                     Travel at the speed of sight
+                  </h2>
+                  <a
+                     class="cursor-pointer rounded-md bg-blue-500 px-4 leading-[2.5rem] font-semibold text-white hover:bg-blue-600 focus:ring-3 active:bg-blue-700"
+                     href="https://addons.mozilla.org/en-US/firefox/addon/hop"
+                     target="_blank"
+                     >Install on Firefox</a
+                  >
+                  <a
+                     class="cursor-pointer rounded-md bg-yellow-500 px-4 leading-[2.5rem] font-semibold text-white hover:bg-yellow-600 focus:ring-3 active:bg-yellow-700"
+                     href="https://chrome.google.com/webstore/detail/hop/djdlkcbfbdebfaoakhnoienanaakgccd"
+                     target="_blank"
+                     >Install on Chrome</a
+                  >
+               </div>
+            </section>
+            <section
+               class="flex flex-col items-center justify-between space-y-4 md:flex-row md:space-y-0 md:px-24 lg:px-48"
+            >
+               <div class="flex items-center justify-center space-x-2">
+                  <svg
+                     aria-hidden="true"
+                     fill="currentColor"
+                     viewBox="0 0 512 512"
+                     class="size-8"
+                     xmlns="http://www.w3.org/2000/svg"
+                  >
+                     <path
+                        d="M464 448H48c-26.51 0-48-21.49-48-48V112c0-26.51 21.49-48 48-48h416c26.51 0 48 21.49 48 48v288c0 26.51-21.49 48-48 48zM112 120c-30.928 0-56 25.072-56 56s25.072 56 56 56 56-25.072 56-56-25.072-56-56-56zM64 384h384V272l-87.515-87.515c-4.686-4.686-12.284-4.686-16.971 0L208 320l-55.515-55.515c-4.686-4.686-12.284-4.686-16.971 0L64 336v48z"
+                     />
+                  </svg>
+                  <h3>Icon-first</h3>
+               </div>
+               <div class="flex items-center justify-center space-x-2">
+                  <svg
+                     aria-hidden="true"
+                     fill="currentColor"
+                     viewBox="0 0 640 512"
+                     class="size-8"
+                     xmlns="http://www.w3.org/2000/svg"
+                  >
+                     <path
+                        d="M18.32 255.78L192 223.96l-91.28 68.69c-10.08 10.08-2.94 27.31 11.31 27.31h222.7c-9.44-26.4-14.73-54.47-14.73-83.38v-42.27l-119.73-87.6c-23.82-15.88-55.29-14.01-77.06 4.59L5.81 227.64c-12.38 10.33-3.45 30.42 12.51 28.14zm556.87 34.1l-100.66-50.31A47.992 47.992 0 0 1 448 196.65v-36.69h64l28.09 22.63c6 6 14.14 9.37 22.63 9.37h30.97a32 32 0 0 0 28.62-17.69l14.31-28.62a32.005 32.005 0 0 0-3.02-33.51l-74.53-99.38C553.02 4.7 543.54 0 533.47 0H296.02c-7.13 0-10.7 8.57-5.66 13.61L352 63.96 292.42 88.8c-5.9 2.95-5.9 11.36 0 14.31L352 127.96v108.62c0 72.08 36.03 139.39 96 179.38-195.59 6.81-344.56 41.01-434.1 60.91C5.78 478.67 0 485.88 0 494.2 0 504 7.95 512 17.76 512h499.08c63.29.01 119.61-47.56 122.99-110.76 2.52-47.28-22.73-90.4-64.64-111.36zM489.18 66.25l45.65 11.41c-2.75 10.91-12.47 18.89-24.13 18.26-12.96-.71-25.85-12.53-21.52-29.67z"
+                     />
+                  </svg>
+                  <h3>Drag and drop</h3>
+               </div>
+               <div class="flex items-center justify-center space-x-2">
+                  <svg
+                     aria-hidden="true"
+                     fill="currentColor"
+                     viewBox="0 0 576 512"
+                     class="size-8"
+                     xmlns="http://www.w3.org/2000/svg"
+                  >
+                     <path
+                        d="M528 448H48c-26.51 0-48-21.49-48-48V112c0-26.51 21.49-48 48-48h480c26.51 0 48 21.49 48 48v288c0 26.51-21.49 48-48 48zM128 180v-40c0-6.627-5.373-12-12-12H76c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h40c6.627 0 12-5.373 12-12zm96 0v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h40c6.627 0 12-5.373 12-12zm96 0v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h40c6.627 0 12-5.373 12-12zm96 0v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h40c6.627 0 12-5.373 12-12zm96 0v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h40c6.627 0 12-5.373 12-12zm-336 96v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h40c6.627 0 12-5.373 12-12zm96 0v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h40c6.627 0 12-5.373 12-12zm96 0v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h40c6.627 0 12-5.373 12-12zm96 0v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h40c6.627 0 12-5.373 12-12zm-336 96v-40c0-6.627-5.373-12-12-12H76c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h40c6.627 0 12-5.373 12-12zm288 0v-40c0-6.627-5.373-12-12-12H172c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h232c6.627 0 12-5.373 12-12zm96 0v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h40c6.627 0 12-5.373 12-12z"
+                     />
+                  </svg>
+                  <h3>Power user friendly</h3>
+               </div>
+            </section>
+            <section
+               class="flex flex-col items-start space-y-4 md:px-24 lg:px-48"
+            >
+               <h2 class="font-semibold">Keyboard shortcuts</h2>
+               <div class="grid w-full grid-cols-1 gap-x-16 md:grid-cols-2">
+                  <div class="flex justify-between px-2 py-4">
+                     Open popup
+                     <span
+                        ><kbd>alt</kbd> + <kbd>shift</kbd> + <kbd>o</kbd></span
+                     >
+                  </div>
+                  <div
+                     class="flex justify-between border-t border-zinc-200 px-2 py-4 md:border-none"
+                  >
+                     Visit link 1 through 9
+                     <span><kbd>1..9</kbd></span>
+                  </div>
+                  <div
+                     class="flex justify-between border-t border-zinc-200 px-2 py-4"
+                  >
+                     Visit in new tab
+                     <span><kbd>ctrl</kbd> + <kbd>1..9</kbd></span>
+                  </div>
+                  <div
+                     class="flex justify-between border-t border-zinc-200 px-2 py-4"
+                  >
+                     Edit link
+                     <span><kbd>e</kbd> then <kbd>1..9</kbd></span>
+                  </div>
+                  <div
+                     class="flex justify-between border-t border-zinc-200 px-2 py-4"
+                  >
+                     Create new link
+                     <span><kbd>n</kbd></span>
+                  </div>
+                  <div
+                     class="flex justify-between border-t border-zinc-200 px-2 py-4"
+                  >
+                     Close popup
+                     <span><kbd>esc</kbd></span>
+                  </div>
+               </div>
+            </section>
+         </main>
+         <footer
+            class="mt-auto mb-8 flex w-full items-center justify-between pt-8"
+         >
+            <a href="https://github.com/masonmcelvain" target="_blank">
+               Made by
+               <span class="font-semibold hover:underline">@masonmcelvain</span>
+            </a>
+            <nav class="flex space-x-2 md:space-x-4">
+               <a href="https://github.com/masonmcelvain/hop" target="_blank"
+                  >GitHub</a
+               >
+               <a
+                  href="https://addons.mozilla.org/en-US/firefox/addon/hop"
+                  target="_blank"
+                  >Firefox</a
+               >
+               <a
+                  href="https://chrome.google.com/webstore/detail/hop/djdlkcbfbdebfaoakhnoienanaakgccd"
+                  target="_blank"
+                  >Chrome</a
+               >
+            </nav>
+         </footer>
+      </div>
+   </body>
+</html>

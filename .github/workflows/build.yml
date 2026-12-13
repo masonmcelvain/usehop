@@ -1,9 +1,9 @@
-name: Type Check
+name: Build
 
 on: push
 
 jobs:
-   typescript:
+   build:
       runs-on: ubuntu-latest
       steps:
          - name: Checkout
@@ -16,5 +16,7 @@ jobs:
            run: corepack enable && corepack prepare pnpm@11.1.2 --activate
          - name: Install workspaces
            run: pnpm install
-         - name: Check types
-           run: pnpm type-check
+         - name: Build
+           run: pnpm build
+         - name: Check deploy
+           run: pnpm cf deploy --dry-run
