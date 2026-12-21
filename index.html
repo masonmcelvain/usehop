@@ -37,14 +37,21 @@
                class="flex flex-col items-center justify-between md:flex-row md:px-24 lg:px-48"
             >
                <div class="flex flex-col items-center justify-center">
-                  <img
-                     src="/screenshot.png"
-                     alt="Screenshot of hop in action"
-                     width="318"
-                     height="436"
-                     fetchpriority="high"
-                     class="rounded-md shadow-lg shadow-zinc-500"
-                  />
+                  <picture>
+                     <source
+                        type="image/avif"
+                        srcset="/screenshot.avif 1x, /screenshot@2x.avif 2x"
+                     />
+                     <img
+                        src="/screenshot.webp"
+                        srcset="/screenshot.webp 1x, /screenshot@2x.webp 2x"
+                        alt="Screenshot of hop in action"
+                        width="318"
+                        height="435"
+                        fetchpriority="high"
+                        class="rounded-md shadow-lg shadow-zinc-500"
+                     />
+                  </picture>
                </div>
                <div
                   class="mt-12 flex flex-col items-center justify-center space-y-4 text-center md:mt-0"
