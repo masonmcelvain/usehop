@@ -42,18 +42,21 @@
                      <source
                         media="(prefers-color-scheme: dark)"
                         srcset="
-                           /screenshot-light.webp    1x,
-                           /screenshot-light-2x.webp 2x
+                           /screenshot-dark.webp    1x,
+                           /screenshot-dark-2x.webp 2x
                         "
                      />
                      <img
-                        src="/screenshot.webp"
-                        srcset="/screenshot.webp 1x, /screenshot-2x.webp 2x"
+                        src="/screenshot-light.webp"
+                        srcset="
+                           /screenshot-light.webp    1x,
+                           /screenshot-light-2x.webp 2x
+                        "
                         alt="Screenshot of hop in action"
                         width="318"
                         height="436"
                         fetchpriority="high"
-                        class="rounded-md shadow-lg shadow-zinc-500 dark:shadow-black"
+                        class="rounded-md shadow-xl ring-1 shadow-zinc-400 ring-zinc-200 dark:shadow-black dark:ring-zinc-700"
                      />
                   </picture>
                </div>
