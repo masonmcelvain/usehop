@@ -3,6 +3,7 @@
    <head>
       <meta charset="utf-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <meta name="color-scheme" content="light dark" />
       <title>Hop</title>
       <link rel="icon" href="/icon.svg" type="image/svg+xml" />
       <link rel="stylesheet" href="/styles.css" />
@@ -37,15 +38,24 @@
                class="flex flex-col items-center justify-between md:flex-row md:px-24 lg:px-48"
             >
                <div class="flex flex-col items-center justify-center">
-                  <img
-                     src="/screenshot.webp"
-                     srcset="/screenshot.webp 1x, /screenshot@2x.webp 2x"
-                     alt="Screenshot of hop in action"
-                     width="318"
-                     height="436"
-                     fetchpriority="high"
-                     class="rounded-md shadow-lg shadow-zinc-500"
-                  />
+                  <picture>
+                     <source
+                        media="(prefers-color-scheme: dark)"
+                        srcset="
+                           /screenshot-light.webp    1x,
+                           /screenshot-light-2x.webp 2x
+                        "
+                     />
+                     <img
+                        src="/screenshot.webp"
+                        srcset="/screenshot.webp 1x, /screenshot-2x.webp 2x"
+                        alt="Screenshot of hop in action"
+                        width="318"
+                        height="436"
+                        fetchpriority="high"
+                        class="rounded-md shadow-lg shadow-zinc-500 dark:shadow-black"
+                     />
+                  </picture>
                </div>
                <div
                   class="mt-12 flex flex-col items-center justify-center space-y-4 text-center md:mt-0"
@@ -125,31 +135,31 @@
                      >
                   </div>
                   <div
-                     class="flex justify-between border-t border-zinc-200 px-2 py-4 md:border-none"
+                     class="flex justify-between border-t border-zinc-200 px-2 py-4 md:border-none dark:border-zinc-700"
                   >
                      Visit link 1 through 9
                      <span><kbd>1..9</kbd></span>
                   </div>
                   <div
-                     class="flex justify-between border-t border-zinc-200 px-2 py-4"
+                     class="flex justify-between border-t border-zinc-200 px-2 py-4 dark:border-zinc-700"
                   >
                      Visit in new tab
                      <span><kbd>ctrl</kbd> + <kbd>1..9</kbd></span>
                   </div>
                   <div
-                     class="flex justify-between border-t border-zinc-200 px-2 py-4"
+                     class="flex justify-between border-t border-zinc-200 px-2 py-4 dark:border-zinc-700"
                   >
                      Edit link
                      <span><kbd>e</kbd> then <kbd>1..9</kbd></span>
                   </div>
                   <div
-                     class="flex justify-between border-t border-zinc-200 px-2 py-4"
+                     class="flex justify-between border-t border-zinc-200 px-2 py-4 dark:border-zinc-700"
                   >
                      Create new link
                      <span><kbd>n</kbd></span>
                   </div>
                   <div
-                     class="flex justify-between border-t border-zinc-200 px-2 py-4"
+                     class="flex justify-between border-t border-zinc-200 px-2 py-4 dark:border-zinc-700"
                   >
                      Close popup
                      <span><kbd>esc</kbd></span>
