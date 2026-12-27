@@ -25,7 +25,7 @@
       "@tailwindcss/vite": "4.3.5",
       "cf": "1.2.0",
       "husky": "9.1.7",
-      "lint-staged": "17.7.0",
+      "lint-staged": "17.7.1",
       "prettier": "3.10.3",
       "prettier-plugin-tailwindcss": "0.8.1",
       "tailwindcss": "4.3.5",
